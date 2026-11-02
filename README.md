@@ -1,14 +1,14 @@
 # Idriss Boukmouche
 
-Technical lead, Algeria. I lead engineering on production systems in payments, eSIM distribution and B2B travel booking, and spend the rest of my time on GSM modems, Laravel packages and the occasional simulator.
+Backend / full-stack engineer, Algeria. I built production systems in payments and eSIM distribution with the team I led, I lead engineering on a B2B travel booking platform, and I spend the rest of my time on GSM modems, Laravel packages and the occasional simulator. Open to relocation and remote work.
 
 Day to day: NestJS, Laravel, TypeScript, Vue, gRPC, PostgreSQL, MongoDB, Docker. FastAPI when the job is Python.
 
 ## Work
 
-**Payments.** A payment gateway, mobile and internet top-ups, and a bill payment API for Algerian utilities and telecom operators. Bill payment here is asynchronous whether you like it or not, since the systems it depends on settle on their own schedule, so the API and its SDKs are built around acknowledgements, polling and receipts rather than pretending a request can succeed synchronously. The rest is mostly an exercise in idempotency: one settlement event, one account, once, no matter how many times a callback fires.
+**Payments.** A payment gateway, mobile and internet top-ups, and a bill payment API for Algerian utilities and telecom operators. Bill payment here is asynchronous whether you like it or not, since the systems it depends on settle on their own schedule, so the API and its SDKs were built around acknowledgements, polling and receipts rather than pretending a request can succeed synchronously. The rest is mostly an exercise in idempotency: one settlement event, one account, once, no matter how many times a callback fires.
 
-**eSIM.** A management and distribution platform for eSIM profiles. The work I'm proudest of here is unglamorous: replacing a webhook integration with a typed gRPC contract, splitting an 1,150-line service into units that can be tested on their own, and getting the suite past 500 tests before touching the refund path. That last step caught a refund edge case before it reached a customer.
+**eSIM.** A management and distribution platform for eSIM profiles. The work I'm proudest of there is unglamorous: replacing a webhook integration with a typed gRPC contract, splitting an 1,150-line service into units that can be tested on their own, and getting the suite past 500 tests before touching the refund path. That last step caught a refund edge case before it reached a customer.
 
 **Travel.** A B2B booking platform for travel agencies. Hotel inventory comes from several suppliers whose APIs disagree on almost everything, so instead of an adapter per provider there's one `HotelClient` that tolerates the dialects and normalises at the edge. Laravel and Livewire, built around the payment rails that actually exist in Algeria (domestic cards, no international gateways).
 
@@ -43,3 +43,5 @@ I teach web development to adult learners and run programming, robotics and no-c
 ## Contact
 
 [terminaldz.github.io](https://terminaldz.github.io) · [LinkedIn](https://www.linkedin.com/in/idriss-boukmouche/) · boukemoucheidriss@gmail.com
+
+CV: [English](https://terminaldz.github.io/cv/Idriss-Boukmouche-CV.pdf) · [Français](https://terminaldz.github.io/cv/Idriss-Boukmouche-CV-FR.pdf)

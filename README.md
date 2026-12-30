@@ -1,51 +1,21 @@
 <p align="center">
-<a href="https://terminaldz.github.io/">
-<picture>
-<source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-dark-phone.svg">
-<source media="(max-width: 600px)" srcset="assets/hero-light-phone.svg">
-<source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-<img src="assets/hero-light.svg" width="100%" alt="Idriss Boukmouche, backend engineer and technical lead in Algeria. I build payment, eSIM and travel systems, where each payment counts once.">
-</picture>
+<a href="https://terminaldz.github.io/#gh-light-mode-only">
+<picture><source media="(max-width: 600px)" srcset="assets/hero-light-phone.svg"><img src="assets/hero-light.svg" width="100%" alt="Idriss Boukmouche, backend engineer and technical lead in Algeria. I build payment, eSIM and travel systems, where each payment counts once."></picture>
+</a>
+<a href="https://terminaldz.github.io/#gh-dark-mode-only">
+<picture><source media="(max-width: 600px)" srcset="assets/hero-dark-phone.svg"><img src="assets/hero-dark.svg" width="100%" alt="Idriss Boukmouche, backend engineer and technical lead in Algeria. I build payment, eSIM and travel systems, where each payment counts once."></picture>
 </a>
 </p>
 
 <p align="center">
-<a href="https://terminaldz.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/site-dark.svg"><img src="assets/site-light.svg" height="42" alt="Website"></picture></a>
-<a href="https://terminaldz.github.io/cv/Idriss-Boukmouche-CV.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cv-dark.svg"><img src="assets/cv-light.svg" height="42" alt="CV in English"></picture></a>
-<a href="https://terminaldz.github.io/cv/Idriss-Boukmouche-CV-FR.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cv-fr-dark.svg"><img src="assets/cv-fr-light.svg" height="42" alt="CV en français"></picture></a>
-<a href="https://www.linkedin.com/in/idriss-boukmouche/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg"><img src="assets/linkedin-light.svg" height="42" alt="LinkedIn"></picture></a>
-<a href="mailto:boukemoucheidriss@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/email-dark.svg"><img src="assets/email-light.svg" height="42" alt="Email"></picture></a>
+<a href="https://terminaldz.github.io/#gh-light-mode-only"><img src="assets/site-light.svg" height="42" alt="Website"></a><a href="https://terminaldz.github.io/#gh-dark-mode-only"><img src="assets/site-dark.svg" height="42" alt="Website"></a>
+<a href="https://terminaldz.github.io/cv/Idriss-Boukmouche-CV.pdf#gh-light-mode-only"><img src="assets/cv-light.svg" height="42" alt="CV in English"></a><a href="https://terminaldz.github.io/cv/Idriss-Boukmouche-CV.pdf#gh-dark-mode-only"><img src="assets/cv-dark.svg" height="42" alt="CV in English"></a>
+<a href="https://terminaldz.github.io/cv/Idriss-Boukmouche-CV-FR.pdf#gh-light-mode-only"><img src="assets/cv-fr-light.svg" height="42" alt="CV en français"></a><a href="https://terminaldz.github.io/cv/Idriss-Boukmouche-CV-FR.pdf#gh-dark-mode-only"><img src="assets/cv-fr-dark.svg" height="42" alt="CV en français"></a>
+<a href="https://www.linkedin.com/in/idriss-boukmouche/#gh-light-mode-only"><img src="assets/linkedin-light.svg" height="42" alt="LinkedIn"></a><a href="https://www.linkedin.com/in/idriss-boukmouche/#gh-dark-mode-only"><img src="assets/linkedin-dark.svg" height="42" alt="LinkedIn"></a>
+<a href="mailto:boukemoucheidriss@gmail.com"><img src="assets/email.svg" height="42" alt="Email"></a>
 </p>
 
 Building software since 2019, from design to production. Open to full-time roles and freelance projects, remote or with relocation.
-
-## Your turn: pay the bill
-
-It works here too. Press the buttons and try to be charged twice.
-
-<details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pay-1-dark.svg"><img src="assets/pay-1-light.svg" height="46" align="middle" alt="Pay 2 450,00 DA"></picture></summary>
-<br>
-<picture><source media="(max-width: 600px)" srcset="assets/paid-1-phone.svg"><img src="assets/paid-1.svg" width="100%" alt="Payment sent. Accepted, not paid yet. Settled. Button presses: 1. Times charged: 1."></picture>
-<br><br>
-
-<details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pay-2-dark.svg"><img src="assets/pay-2-light.svg" height="46" align="middle" alt="Pay it again"></picture></summary>
-<br>
-<picture><source media="(max-width: 600px)" srcset="assets/paid-2-phone.svg"><img src="assets/paid-2.svg" width="100%" alt="Same bill, already paid, not sent. Button presses: 2. Times charged: 1."></picture>
-<br><br>
-
-<details>
-<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pay-3-dark.svg"><img src="assets/pay-3-light.svg" height="46" align="middle" alt="New bill, and lose the reply"></picture></summary>
-<br>
-<picture><source media="(max-width: 600px)" srcset="assets/paid-3-phone.svg"><img src="assets/paid-3.svg" width="100%" alt="Payment sent. No reply. Not paying again, asking what happened. It went through. Button presses: 1. Times charged: 1."></picture>
-<br><br>
-
-A lost reply is never a reason to pay again. That is how the bill payment system I designed works, and its [SDK is open source](https://github.com/TerminalDZ/billpay-node-sdk).
-
-</details>
-</details>
-</details>
 
 ## Six systems
 

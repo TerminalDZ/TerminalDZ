@@ -1,47 +1,115 @@
-# Idriss Boukmouche
+<p align="center">
+<a href="https://terminaldz.github.io/">
+<picture>
+<source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-dark-phone.svg">
+<source media="(max-width: 600px)" srcset="assets/hero-light-phone.svg">
+<source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+<img src="assets/hero-light.svg" width="100%" alt="Idriss Boukmouche, backend engineer and technical lead in Algeria. I build payment, eSIM and travel systems, where each payment counts once.">
+</picture>
+</a>
+</p>
 
-Backend / full-stack engineer, Algeria. I built production systems in payments and eSIM distribution with the team I led, I lead engineering on a B2B travel booking platform, and I spend the rest of my time on GSM modems, Laravel packages and the occasional simulator. Open to relocation and remote work.
+<p align="center">
+<a href="https://terminaldz.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/site-dark.svg"><img src="assets/site-light.svg" height="42" alt="Website"></picture></a>
+<a href="https://terminaldz.github.io/cv/Idriss-Boukmouche-CV.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cv-dark.svg"><img src="assets/cv-light.svg" height="42" alt="CV in English"></picture></a>
+<a href="https://terminaldz.github.io/cv/Idriss-Boukmouche-CV-FR.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cv-fr-dark.svg"><img src="assets/cv-fr-light.svg" height="42" alt="CV en français"></picture></a>
+<a href="https://www.linkedin.com/in/idriss-boukmouche/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg"><img src="assets/linkedin-light.svg" height="42" alt="LinkedIn"></picture></a>
+<a href="mailto:boukemoucheidriss@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/email-dark.svg"><img src="assets/email-light.svg" height="42" alt="Email"></picture></a>
+</p>
 
-Day to day: NestJS, Laravel, TypeScript, Vue, gRPC, PostgreSQL, MongoDB, Docker. FastAPI when the job is Python.
+Building software since 2019, from design to production. Open to full-time roles and freelance projects, remote or with relocation.
 
-## Work
+## Your turn: pay the bill
 
-**Payments.** A payment gateway, mobile and internet top-ups, and a bill payment API for Algerian utilities and telecom operators. Bill payment here is asynchronous whether you like it or not, since the systems it depends on settle on their own schedule, so the API and its SDKs were built around acknowledgements, polling and receipts rather than pretending a request can succeed synchronously. The rest is mostly an exercise in idempotency: one settlement event, one account, once, no matter how many times a callback fires.
+It works here too. Press the buttons and try to be charged twice.
 
-**eSIM.** A management and distribution platform for eSIM profiles. The work I'm proudest of there is unglamorous: replacing a webhook integration with a typed gRPC contract, splitting an 1,150-line service into units that can be tested on their own, and getting the suite past 500 tests before touching the refund path. That last step caught a refund edge case before it reached a customer.
+<details>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pay-1-dark.svg"><img src="assets/pay-1-light.svg" height="46" align="middle" alt="Pay 2 450,00 DA"></picture></summary>
+<br>
+<picture><source media="(max-width: 600px)" srcset="assets/paid-1-phone.svg"><img src="assets/paid-1.svg" width="100%" alt="Payment sent. Accepted, not paid yet. Settled. Button presses: 1. Times charged: 1."></picture>
+<br><br>
 
-**Travel.** A B2B booking platform for travel agencies. Hotel inventory comes from several suppliers whose APIs disagree on almost everything, so instead of an adapter per provider there's one `HotelClient` that tolerates the dialects and normalises at the edge. Laravel and Livewire, built around the payment rails that actually exist in Algeria (domestic cards, no international gateways).
+<details>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pay-2-dark.svg"><img src="assets/pay-2-light.svg" height="46" align="middle" alt="Pay it again"></picture></summary>
+<br>
+<picture><source media="(max-width: 600px)" srcset="assets/paid-2-phone.svg"><img src="assets/paid-2.svg" width="100%" alt="Same bill, already paid, not sent. Button presses: 2. Times charged: 1."></picture>
+<br><br>
+
+<details>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pay-3-dark.svg"><img src="assets/pay-3-light.svg" height="46" align="middle" alt="New bill, and lose the reply"></picture></summary>
+<br>
+<picture><source media="(max-width: 600px)" srcset="assets/paid-3-phone.svg"><img src="assets/paid-3.svg" width="100%" alt="Payment sent. No reply. Not paying again, asking what happened. It went through. Button presses: 1. Times charged: 1."></picture>
+<br><br>
+
+A lost reply is never a reason to pay again. That is how the bill payment system I designed works, and its [SDK is open source](https://github.com/TerminalDZ/billpay-node-sdk).
+
+</details>
+</details>
+</details>
+
+## Six systems
+
+Different businesses, the same question each time: how do many things become exactly one result?
+
+<a href="https://terminaldz.github.io/#work">
+<picture>
+<source media="(max-width: 600px)" srcset="assets/systems-phone.svg">
+<img src="assets/systems.svg" width="100%" alt="Bill payment, travel platforms, eSIM, national membership, adventure park and stadium inspection, drawn as the object each system produces">
+</picture>
+</a>
+
+| System | Many in, one result | In figures |
+| :-- | :-- | :-- |
+| [**Bill payment**](https://terminaldz.github.io/#bill) | Many callbacks, one settlement | **1** charge |
+| [**Travel platforms**](https://terminaldz.github.io/#hanger) | Many suppliers, one search | **340+** agencies |
+| [**eSIM**](https://terminaldz.github.io/#sim) | Many messages, one order status | **500+** tests |
+| [**National membership**](https://terminaldz.github.io/#member) | Many offices, one member file | **2,100+** tests |
+| [**Adventure park**](https://terminaldz.github.io/#ticket) | Many ways in, one gate | **8** roles |
+| [**Stadium inspection**](https://terminaldz.github.io/#clip) | Many checks, one score | **12** steps |
+
+## My own products
+
+<table>
+<tr>
+<td width="42%"><a href="https://tarz.online/"><img src="assets/tarz-studio.webp" width="100%" alt="The Tarz Studio editor with an embroidered medallion and Arabic lettering"></a></td>
+<td><b><a href="https://tarz.online/">Tarz Studio</a></b><br>Embroidery software for Windows, macOS and Linux. Letters in Arabic and Latin, previews in 3D and reads 45 machine formats.<br><br><sub>Rust, WebAssembly, Vue.js, Tauri</sub></td>
+</tr>
+<tr>
+<td width="42%"><a href="https://github.com/TerminalDZ/vidcreat"><img src="assets/reelforge.webp" width="100%" alt="The ReelForge editor with its timeline"></a></td>
+<td><b><a href="https://github.com/TerminalDZ/vidcreat">ReelForge</a></b><br>Open-source video editor. A voice recording and one YAML file become a finished vertical video, with captions timed to each word.<br><br><sub>TypeScript, Node.js, FFmpeg</sub></td>
+</tr>
+<tr>
+<td width="42%"><a href="https://terminaldz.itch.io/mountain-of-lost-things"><img src="assets/mountain.webp" width="100%" alt="A mountain made of clocks, cups, books and toys"></a></td>
+<td><b><a href="https://terminaldz.itch.io/mountain-of-lost-things">Mountain of Lost Things</a></b><br>A calm 3D game, free. Take a mountain of lost things apart, one item at a time, in the browser or on Android.<br><br><sub>Godot, GDScript</sub></td>
+</tr>
+</table>
 
 ## Open source
 
-**Payments**
+Tools I needed and could not find, mostly for hardware, delivery and payments in Algeria.
 
-- [billpay-node-sdk](https://github.com/TerminalDZ/billpay-node-sdk). Node.js/TypeScript SDK for a bill payment API covering Algerian utilities and telecom operators. Zero runtime dependencies, ships CJS, ESM and types. The README spends most of its length on the one thing integrators get wrong: a `200` is an acknowledgement, not a result.
-- [ocpay-python-sdk](https://github.com/TerminalDZ/ocpay-python-sdk), [ocpay-flutter-sdk](https://github.com/TerminalDZ/ocpay-flutter-sdk). SDKs for a payment gateway: create a payment link, check its status, handle the failure modes properly.
+| Repository | What it does |
+| :-- | :-- |
+| [**SIM-Card-Management-System-DZ**](https://github.com/TerminalDZ/SIM-Card-Management-System-DZ) | Runs several USB modems at once: SMS, USSD and SIM details for Algeria's three operators |
+| [**tarz-text**](https://github.com/TerminalDZ/tarz-text) | Turns Arabic, Latin and Tifinagh text into shapes an embroidery machine can sew |
+| [**zrexpress-sdk**](https://github.com/TerminalDZ/zrexpress-sdk) | All 117 operations of the ZR Express delivery API, with a NestJS module |
+| [**billpay-node-sdk**](https://github.com/TerminalDZ/billpay-node-sdk) | Bill payment SDK with no runtime dependencies |
+| [**Laravel-Yalidine**](https://github.com/TerminalDZ/Laravel-Yalidine) | The Yalidine delivery API for Laravel: parcels, tracking and fees |
+| [**AT-Command-Emulator**](https://github.com/TerminalDZ/AT-Command-Emulator) | A GSM modem in software, to test modem code without hardware |
+| [**contexto-solver**](https://github.com/TerminalDZ/contexto-solver) | Plays a word-guessing game by itself, using word embeddings |
+| [**ocpay-python-sdk**](https://github.com/TerminalDZ/ocpay-python-sdk), [**ocpay-flutter-sdk**](https://github.com/TerminalDZ/ocpay-flutter-sdk) | Create a payment link, check its status, handle what fails |
 
-**Telecom and hardware**
+**What I work with:** TypeScript, NestJS, PHP, Laravel, Livewire, PostgreSQL, PostGIS, MySQL, MongoDB, Redis, Meilisearch, gRPC, Vue.js, Nuxt, React, Flutter, Python, FastAPI, Rust, Go, Docker.
 
-- [SIM-Card-Management-System-DZ](https://github.com/TerminalDZ/SIM-Card-Management-System-DZ). Async FastAPI REST and WebSocket API that drives several Huawei USB modems at once for SMS, USSD and SIM info, with operator profiles for Ooredoo, Djezzy and Mobilis kept in editable JSON rather than in code. Docker with USB pass-through.
-- [AT-Command-Emulator](https://github.com/TerminalDZ/AT-Command-Emulator). Simulates a GSM modem so modem code can be tested without hardware or a live SIM.
-- [iba-serial](https://github.com/TerminalDZ/iba-serial). Cross-platform PHP serial port library tuned for AT commands (Windows COM, Linux ttyUSB, macOS cu).
+<br>
 
-**Laravel and PHP**
+<a href="mailto:boukemoucheidriss@gmail.com">
+<picture>
+<source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hire-dark-phone.svg">
+<source media="(max-width: 600px)" srcset="assets/hire-light-phone.svg">
+<source media="(prefers-color-scheme: dark)" srcset="assets/hire-dark.svg">
+<img src="assets/hire-light.svg" width="100%" alt="Hire me for a role, or for a project. boukemoucheidriss@gmail.com">
+</picture>
+</a>
 
-- [Laravel-Yalidine](https://github.com/TerminalDZ/Laravel-Yalidine). Laravel package for the Yalidine delivery API: parcels, tracking, wilaya and commune data, fee calculation, rate-limit handling. On Packagist as `terminaldz/laravel-yalidine`.
-- [electron-php-mysql](https://github.com/TerminalDZ/electron-php-mysql). Bundles PHP and MySQL inside Electron for offline desktop installs of PHP apps.
-- [WebToDesk](https://github.com/TerminalDZ/WebToDesk). Wraps a website into a native desktop app on Electron.
-
-**Experiments**
-
-- [contexto-solver](https://github.com/TerminalDZ/contexto-solver). Go CLI that plays contexto.me end to end with Playwright, hill-climbing over GloVe nearest neighbours. Built for fun, kept because the embedding search turned out to be a useful reference.
-- [OSM-Pathfinder-Simulator](https://github.com/TerminalDZ/OSM-Pathfinder-Simulator), [PathWeaver-MPC-Simulator](https://github.com/TerminalDZ/PathWeaver-MPC-Simulator). Pathfinding on real OpenStreetMap data, and model predictive control of a car along a planned path, both in the browser.
-
-## Teaching and community
-
-I teach web development to adult learners and run programming, robotics and no-code workshops for young people across Algeria. I also lead the digitisation of a national scouting alumni organisation's management system, which started as [IntisarApp](https://github.com/TerminalDZ/IntisarApp) and grew from there.
-
-## Contact
-
-[terminaldz.github.io](https://terminaldz.github.io) · [LinkedIn](https://www.linkedin.com/in/idriss-boukmouche/) · boukemoucheidriss@gmail.com
-
-CV: [English](https://terminaldz.github.io/cv/Idriss-Boukmouche-CV.pdf) · [Français](https://terminaldz.github.io/cv/Idriss-Boukmouche-CV-FR.pdf)
+<p align="center"><a href="https://terminaldz.github.io/">English</a> · <a href="https://terminaldz.github.io/fr/">Français</a> · <a href="https://terminaldz.github.io/ar/">العربية</a></p>
